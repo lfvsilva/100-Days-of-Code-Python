@@ -2,21 +2,22 @@
 
 Study repository based on **100 Days of Code: The Complete Python Pro Bootcamp**. Each folder is an independent project organized by course level and day.
 
-This checkout contains 19 documented projects: 13 in `Beginner` and 6 in `Intermediate`.
+This checkout contains 23 documented day projects: 13 in `Beginner` and 10 in `Intermediate`.
 
 ## How to use
 
 1. Install Python 3.10+.
-2. Open the folder for the project you want to run.
-3. Run the file shown in that project's README with `python filename.py`.
+2. Read the project's README for its dependencies and required working directory.
+3. Run the command shown in that project's README.
 
-Most projects are terminal programs. The `turtle` projects open a graphical window. Day 18 also requires `colorgram.py`:
+Most projects are terminal programs. The `turtle` projects open a graphical window. Day 18 also requires `colorgram.py`, and Day 25 requires `pandas`:
 
 ```bash
 pip install colorgram.py
+pip install pandas
 ```
 
-`requirements.txt` is empty because nearly all exercises use the standard library.
+`requirements.txt` is currently empty; install the dependencies listed in each project's README as needed.
 
 ## Projects
 
@@ -50,6 +51,10 @@ pip install colorgram.py
 | 18 | Hirst Painting with Turtle | [README](Intermediate/Day%2018/README.md) |
 | 19 | Turtle Race | [README](Intermediate/Day%2019%20-%20Turtle%20Race/README.md) |
 | 20–21 | Snake Game | [README](Intermediate/Day%2020-21%20-%20Snake%20Game/README.md) |
+| 22 | Pong Game | [README](Intermediate/Day%2022%20-%20Pong%20Game/README.md) |
+| 23 | Turtle Crossing Capstone | [README](Intermediate/Day%2023%20-%20Crossing%20Capstone/README.md) |
+| 24 | Snake Game With High Score and Mail Merge | [README](Intermediate/Day%2024%20-%20Snake%20Game%20With%20High%20Score%20and%20Mail%20Merge/README.md) |
+| 25 | Name the US States Game | [README](Intermediate/Day%2025%20-%20Name%20the%20US%20States%20Game/README.md) |
 
 ## Notes
 
