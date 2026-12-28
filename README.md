@@ -2,7 +2,7 @@
 
 Study repository based on **100 Days of Code: The Complete Python Pro Bootcamp**. Each folder is an independent project organized by course level and day.
 
-This checkout contains 24 documented day projects: 13 in `Beginner` and 11 in `Intermediate`.
+This checkout contains 25 documented day projects: 13 in `Beginner` and 12 in `Intermediate`.
 
 ## How to use
 
@@ -10,7 +10,7 @@ This checkout contains 24 documented day projects: 13 in `Beginner` and 11 in `I
 2. Read the project's README for its dependencies and required working directory.
 3. Run the command shown in that project's README.
 
-Most projects are terminal programs. The `turtle` projects open a graphical window. Day 18 also requires `colorgram.py`, and Days 25 and 26 require `pandas`:
+Most projects are terminal programs. The `turtle` projects and the Day 27 Tkinter converter open a graphical window. Day 18 also requires `colorgram.py`, and Days 25 and 26 require `pandas`:
 
 ```bash
 pip install colorgram.py
@@ -56,10 +56,11 @@ pip install pandas
 | 24 | Snake Game With High Score and Mail Merge | [README](Intermediate/Day%2024%20-%20Snake%20Game%20With%20High%20Score%20and%20Mail%20Merge/README.md) |
 | 25 | Name the US States Game | [README](Intermediate/Day%2025%20-%20Name%20the%20US%20States%20Game/README.md) |
 | 26 | NATO Alphabet | [README](Intermediate/Day%2026%20-%20NATO%20Alphabet/README.md) |
+| 27 | Miles to KM Converter | [README](Intermediate/Day%2027%20-%20Miles%20to%20KM%20Converter/README.md) |
 
 ## Notes
 
 - These are educational exercises and some assume valid user input.
 - Run projects that import local modules from their own folder.
-- `turtle` requires a graphical environment.
+- `turtle` and `tkinter` require a graphical environment.
 - The original exercise code is preserved; some scripts may need small environment or syntax adjustments before running.
