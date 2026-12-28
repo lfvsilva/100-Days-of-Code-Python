@@ -2,7 +2,7 @@
 
 Study repository based on **100 Days of Code: The Complete Python Pro Bootcamp**. Each folder is an independent project organized by course level and day.
 
-This checkout contains 23 documented day projects: 13 in `Beginner` and 10 in `Intermediate`.
+This checkout contains 24 documented day projects: 13 in `Beginner` and 11 in `Intermediate`.
 
 ## How to use
 
@@ -10,7 +10,7 @@ This checkout contains 23 documented day projects: 13 in `Beginner` and 10 in `I
 2. Read the project's README for its dependencies and required working directory.
 3. Run the command shown in that project's README.
 
-Most projects are terminal programs. The `turtle` projects open a graphical window. Day 18 also requires `colorgram.py`, and Day 25 requires `pandas`:
+Most projects are terminal programs. The `turtle` projects open a graphical window. Day 18 also requires `colorgram.py`, and Days 25 and 26 require `pandas`:
 
 ```bash
 pip install colorgram.py
@@ -55,6 +55,7 @@ pip install pandas
 | 23 | Turtle Crossing Capstone | [README](Intermediate/Day%2023%20-%20Crossing%20Capstone/README.md) |
 | 24 | Snake Game With High Score and Mail Merge | [README](Intermediate/Day%2024%20-%20Snake%20Game%20With%20High%20Score%20and%20Mail%20Merge/README.md) |
 | 25 | Name the US States Game | [README](Intermediate/Day%2025%20-%20Name%20the%20US%20States%20Game/README.md) |
+| 26 | NATO Alphabet | [README](Intermediate/Day%2026%20-%20NATO%20Alphabet/README.md) |
 
 ## Notes
 
