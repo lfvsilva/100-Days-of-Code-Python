@@ -1,13 +1,11 @@
 from tkinter import *
-import time
-import datetime
 # ---------------------------- CONSTANTS ------------------------------- #
 PINK = "#e2979c"
 RED = "#e7305b"
 GREEN = "#9bdeac"
 YELLOW = "#f7f5dd"
 FONT_NAME = "Courier"
-WORK_MIN = 0.1
+WORK_MIN = 25
 SHORT_BREAK_MIN = 5
 LONG_BREAK_MIN = 20
 
@@ -16,12 +14,13 @@ timer = None
 
 # ---------------------------- TIMER RESET ------------------------------- # 
 def reset_timer():
-    window.after_cancel(timer)
-    check_marks.config(text="")
-    timer_label.config(text="Timer")
-    canvas.itemconfig(timer_text, text="00:00")
     global reps
-    reps = 0
+    if reps > 0:
+        window.after_cancel(timer)
+        check_marks.config(text="")
+        timer_label.config(text="Timer")
+        canvas.itemconfig(timer_text, text="00:00")
+        reps = 0
     
 
 # ---------------------------- TIMER MECHANISM ------------------------------- # 
@@ -82,7 +81,7 @@ start_button.grid(row=2, column=0)
 reset_button = Button(text="Reset", command=reset_timer)
 reset_button.grid(row=2, column=2)
 
-# Timer Label
+# Check Marks
 check_marks = Label(bg=YELLOW, fg=GREEN)
 check_marks.grid(row=3, column=1)
 

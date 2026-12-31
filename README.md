@@ -2,7 +2,7 @@
 
 Study repository based on **100 Days of Code: The Complete Python Pro Bootcamp**. Each folder is an independent project organized by course level and day.
 
-This checkout contains 26 documented day projects: 13 in `Beginner` and 13 in `Intermediate`.
+This checkout contains 27 documented day projects: 13 in `Beginner` and 14 in `Intermediate`.
 
 ## How to use
 
@@ -10,11 +10,12 @@ This checkout contains 26 documented day projects: 13 in `Beginner` and 13 in `I
 2. Read the project's README for its dependencies and required working directory.
 3. Run the command shown in that project's README.
 
-Most projects are terminal programs. The `turtle` projects and the Day 27 and 28 Tkinter applications open a graphical window. Day 18 also requires `colorgram.py`, and Days 25 and 26 require `pandas`:
+Most projects are terminal programs. The `turtle` projects and the Day 27, 28, and 29 Tkinter applications open a graphical window. Day 18 also requires `colorgram.py`, Days 25 and 26 require `pandas`, and Day 29 requires `pyperclip`:
 
 ```bash
 pip install colorgram.py
 pip install pandas
+pip install pyperclip
 ```
 
 `requirements.txt` is currently empty; install the dependencies listed in each project's README as needed.
@@ -58,6 +59,7 @@ pip install pandas
 | 26 | NATO Alphabet | [README](Intermediate/Day%2026%20-%20NATO%20Alphabet/README.md) |
 | 27 | Miles to KM Converter | [README](Intermediate/Day%2027%20-%20Miles%20to%20KM%20Converter/README.md) |
 | 28 | Pomodoro Timer | [README](Intermediate/Day%2028%20-%20Pomodoro%20Timer/README.md) |
+| 29 | Password Manager | [README](Intermediate/Day%2029%20-%20Password%20Manager/README.md) |
 
 ## Notes
 
